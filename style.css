@@ -355,6 +355,9 @@ body.disable-transparency #settingThemeTitle {
 body.disable-transparency .setting-info p {
     color: #333333 !important;
 }
+body.disable-transparency #about-page p {
+    color: #000000 !important;
+}
 
 /* WINDOWS 7 ENGINE SWITCH CONTROL SLIDERS */
 .switch input:checked + .slider {
