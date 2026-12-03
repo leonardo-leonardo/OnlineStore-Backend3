@@ -66,7 +66,7 @@ const items = [
         name: "Install A Mac OS virtual machine in a Windows laptop/pc. *Note that some processors(some AMD)and graphics aren't supported.",
         price: 200,
         category: "install",
-        img: "https://logos-world.net/wp-content/uploads/2023/03/Mac-Logo.png",
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Install%20a%20MacOS.jpg",
         desc: "Installing a Mac OS in your Windows pc, using VMware Workstation Pro. #I will also maximize the performance of the VM. *The performance may decrease if Mac doesn't support your graphics."
     },
     {
