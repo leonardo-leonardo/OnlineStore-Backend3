@@ -31,8 +31,8 @@ const items = [
         name: "Making Your Laptop/Pc run fastest+Advanced Tweaks🔥",
         price: 100,
         category: "optimizing",
-        img: "https://mirillis.com/blog/wp-content/uploads/2017/10/Increase-PC-Speed-1250x917.jpg",
-        desc: "Advanced registry and system tweaks to squeeze every bit of performance out of your hardware🔥."
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/MAX%20SPEED%20TWEAKS.jpg",
+        desc: "Advanced system tweaks to squeeze every bit of performance out of your hardware🔥. This tweak doesn't just enable the High Performance Power Plan! It enabled the Ultimate Performance Plan, cleaned unnecessary files, unlocked power limits, tuned fans up...and so much more!"
     },
     {
         name: "Free up your laptop/Pc storage",
