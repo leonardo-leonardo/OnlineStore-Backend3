@@ -38,11 +38,11 @@ const items = [
         name: "Free up your laptop/Pc storage",
         price: 100,
         category: "optimizing",
-        img: "https://iphonewired.com/wp-content/uploads/2022/11/1669772263_maxresdefault.jpg",
-        desc: "Professional cleaning of cache, Windows update leftovers, files that are no longer needed to regain lost space."
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Storage%20Cleanup.jpg",
+        desc: "Professional cleaning of cache, Windows update leftovers, and files that are no longer needed to regain lost space. Additionally, we will use an advanced compression method to make your files usable while saving disk space. #Your personal files remain untouched!"
     },
     {
-        name: "Extend your laptop and Pc's battery life",
+        name: "Extend your laptop's and Pc's battery life",
         price: 100,
         category: "optimizing",
         img: "https://static1.howtogeekimages.com/wordpress/wp-content/uploads/2021/09/battery_saver_hero_3.jpg",
