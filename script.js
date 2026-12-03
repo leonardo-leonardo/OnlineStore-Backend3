@@ -53,7 +53,7 @@ const items = [
         price: 150,
         category: "install",
         img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Install%20Another%20OS.jpg",
-        desc: "Dual-boot setup for Windows11, Windows10, Ubuntu, Tiny11 and Windows 7. System compatibility check included. #I can also install other operating systems if your hardware allows! *Unfortunately, some operating systems is unable to install because laptops/pc hardware doesn't support."
+        desc: "Dual-boot setup for Windows11, Windows10, Ubuntu, Tiny11(Lightweight and debloated Windows 11) and more Linux Distro. System compatibility check included. #I can also install other operating systems if your hardware allows! *Unfortunately, some operating systems are unable to be installed because laptops/pc hardware doesn't support."
     },
     {
         name: "Diagnose your laptop/Pc",
