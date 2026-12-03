@@ -45,7 +45,7 @@ const items = [
         name: "Extend your laptop's and Pc's battery life",
         price: 100,
         category: "optimizing",
-        img: "https://static1.howtogeekimages.com/wordpress/wp-content/uploads/2021/09/battery_saver_hero_3.jpg",
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Maximize%20Battery%20Life%20icon.jpg",
         desc: "Our professional battery life extender didn't just enable the power saver plan; we include several additional tweaks such as enabling C states and core parking, disk power saving mode, switching to Optimus mode for graphics, and a lot more🔋"
     },
     {
