@@ -59,8 +59,8 @@ const items = [
         name: "Diagnose your laptop/Pc",
         price: 100,
         category: "diagnose",
-        img: "https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2017/12/Signs-Computer-Has-Virus-Featured.jpg",
-        desc: "A full set of diagnostics to identify bottlenecks; this is cheaper because it only includes diagnosing."
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Diagnose%20Your%20Laptop%2C%20PC.jpg",
+        desc: "A full set of diagnostics to identify bottlenecks before paying more for fixing the problems."
     },
     {
         name: "Install A Mac OS virtual machine in a Windows laptop/pc. *Note that some processors(some AMD)and graphics aren't supported.",
