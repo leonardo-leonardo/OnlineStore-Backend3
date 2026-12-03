@@ -24,7 +24,7 @@ const items = [
         name: "Flappy Bird Game",
         price: 5,
         category: "games",
-        img: "https://tse1.mm.bing.net/th/id/OIP.rsI7PGvojKE3hmTpIVr4UwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        img: "https://raw.githubusercontent.com/leonardo-leonardo/OnlineStore-Backend3/refs/heads/main/images/Flappy%20Bird%20Game%20Image.jpg",
         desc: "A classic, easy-to-play side-scroller game. Navigate through the pipes and beat your high score!"
     },
     {
